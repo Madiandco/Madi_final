@@ -1,5 +1,5 @@
 MADI & CO. SINGLE-PAGE WEBSITE
-
+Vercel deployment test
 FILES
 - index.html: all one-page sections and page metadata
 - css/style.css: responsive layout and visual styles
